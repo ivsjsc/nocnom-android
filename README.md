@@ -10,6 +10,10 @@ Native Android client for **nOcnOm**.
 - Android SDK 36
 - Gradle 9.5.1 / AGP 9.2.1 / Compose Kotlin plugin 2.3.20
 
+## How a meal plan is tested
+
+Start with [nutrition calculations](app/src/test/java/vn/ivsjsc/nocnom/domain/nutrition/NutritionMathTest.kt), then follow [recommendation rules](app/src/test/java/vn/ivsjsc/nocnom/domain/meal/RecommendationEngineTest.kt) and [daily suggestions](app/src/test/java/vn/ivsjsc/nocnom/domain/meal/DailySuggestionsTest.kt). This sequence helps isolate a calculation error from a change in how meals are chosen.
+
 ## Current scope
 
 - Native authentication gate
